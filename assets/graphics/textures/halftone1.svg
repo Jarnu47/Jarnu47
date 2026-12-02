@@ -1,0 +1,2394 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="512"
+   height="512"
+   viewBox="0 0 512 512"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="halftone1.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="px"
+     inkscape:zoom="1.5879823"
+     inkscape:cx="224.49873"
+     inkscape:cy="254.09604"
+     inkscape:window-width="2240"
+     inkscape:window-height="1294"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient2"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#262626;stop-opacity:1;"
+         offset="0"
+         id="stop2" />
+      <stop
+         style="stop-color:#b4b4b4;stop-opacity:1;"
+         offset="1"
+         id="stop3" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient2"
+       id="linearGradient3"
+       x1="0"
+       y1="0"
+       x2="512"
+       y2="512"
+       gradientUnits="userSpaceOnUse" />
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     style="display:none">
+    <rect
+       style="fill:url(#linearGradient3);fill-opacity:1;stroke-width:1.51702"
+       id="rect1"
+       width="512"
+       height="512"
+       x="0"
+       y="0" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Layer 2">
+    <circle
+       style="display:inline;fill:#decaae;fill-opacity:1;stroke-width:0;stroke-dasharray:none"
+       id="path4"
+       cx="-16"
+       cy="-16"
+       r="16"
+       inkscape:tile-cx="16"
+       inkscape:tile-cy="16"
+       inkscape:tile-w="32"
+       inkscape:tile-h="32"
+       inkscape:tile-x0="0"
+       inkscape:tile-y0="0" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.83529413,0,0,0.83529413,29.364706,29.364706)"
+       fill="#2a2a2a"
+       stroke="#2a2a2a"
+       id="use1933" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.81568629,0,0,0.81568629,29.050981,61.05098)"
+       fill="#2f2f2f"
+       stroke="#2f2f2f"
+       id="use1934" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.80000001,0,0,0.80000001,28.8,92.8)"
+       fill="#333333"
+       stroke="#333333"
+       id="use1935" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.78039217,0,0,0.78039217,28.486275,124.48627)"
+       fill="#383838"
+       stroke="#383838"
+       id="use1936" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.7647059,0,0,0.7647059,28.235294,156.2353)"
+       fill="#3c3c3c"
+       stroke="#3c3c3c"
+       id="use1937" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.74509799,0,0,0.74509799,27.921568,187.92157)"
+       fill="#414141"
+       stroke="#414141"
+       id="use1938" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.72941172,0,0,0.72941172,27.670588,219.67059)"
+       fill="#454545"
+       stroke="#454545"
+       id="use1939" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.71372545,0,0,0.71372545,27.419607,251.4196)"
+       fill="#494949"
+       stroke="#494949"
+       id="use1940" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.69411767,0,0,0.69411767,27.105883,283.10589)"
+       fill="#4e4e4e"
+       stroke="#4e4e4e"
+       id="use1941" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.67843139,0,0,0.67843139,26.854902,314.8549)"
+       fill="#525252"
+       stroke="#525252"
+       id="use1942" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.65882349,0,0,0.65882349,26.541176,346.54117)"
+       fill="#575757"
+       stroke="#575757"
+       id="use1943" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.64313722,0,0,0.64313722,26.290196,378.29019)"
+       fill="#5b5b5b"
+       stroke="#5b5b5b"
+       id="use1944" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.62352943,0,0,0.62352943,25.976471,409.97647)"
+       fill="#606060"
+       stroke="#606060"
+       id="use1945" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.60784316,0,0,0.60784316,25.725491,441.72549)"
+       fill="#646464"
+       stroke="#646464"
+       id="use1946" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.58823526,0,0,0.58823526,25.411764,473.41177)"
+       fill="#696969"
+       stroke="#696969"
+       id="use1947" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.57254899,0,0,0.57254899,25.160784,505.16079)"
+       fill="#6d6d6d"
+       stroke="#6d6d6d"
+       id="use1948" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.81568629,0,0,0.81568629,61.05098,29.050981)"
+       fill="#2f2f2f"
+       stroke="#2f2f2f"
+       id="use1949" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.80000001,0,0,0.80000001,60.8,60.8)"
+       fill="#333333"
+       stroke="#333333"
+       id="use1950" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.78039217,0,0,0.78039217,60.486274,92.486274)"
+       fill="#383838"
+       stroke="#383838"
+       id="use1951" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.7647059,0,0,0.7647059,60.235295,124.23529)"
+       fill="#3c3c3c"
+       stroke="#3c3c3c"
+       id="use1952" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.74509799,0,0,0.74509799,59.921568,155.92157)"
+       fill="#414141"
+       stroke="#414141"
+       id="use1953" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.72941172,0,0,0.72941172,59.670587,187.67059)"
+       fill="#454545"
+       stroke="#454545"
+       id="use1954" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.71372545,0,0,0.71372545,59.419607,219.4196)"
+       fill="#494949"
+       stroke="#494949"
+       id="use1955" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.69411767,0,0,0.69411767,59.105882,251.10589)"
+       fill="#4e4e4e"
+       stroke="#4e4e4e"
+       id="use1956" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.67843139,0,0,0.67843139,58.854902,282.8549)"
+       fill="#525252"
+       stroke="#525252"
+       id="use1957" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.65882349,0,0,0.65882349,58.541176,314.54117)"
+       fill="#575757"
+       stroke="#575757"
+       id="use1958" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.64313722,0,0,0.64313722,58.290196,346.29019)"
+       fill="#5b5b5b"
+       stroke="#5b5b5b"
+       id="use1959" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.62352943,0,0,0.62352943,57.976471,377.97647)"
+       fill="#606060"
+       stroke="#606060"
+       id="use1960" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.60784316,0,0,0.60784316,57.72549,409.72549)"
+       fill="#646464"
+       stroke="#646464"
+       id="use1961" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.58823526,0,0,0.58823526,57.411764,441.41177)"
+       fill="#696969"
+       stroke="#696969"
+       id="use1962" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.57254899,0,0,0.57254899,57.160784,473.16079)"
+       fill="#6d6d6d"
+       stroke="#6d6d6d"
+       id="use1963" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.55686271,0,0,0.55686271,56.909804,504.90981)"
+       fill="#717171"
+       stroke="#717171"
+       id="use1964" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.80000001,0,0,0.80000001,92.8,28.8)"
+       fill="#333333"
+       stroke="#333333"
+       id="use1965" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.78039217,0,0,0.78039217,92.486274,60.486274)"
+       fill="#383838"
+       stroke="#383838"
+       id="use1966" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.7647059,0,0,0.7647059,92.235295,92.235295)"
+       fill="#3c3c3c"
+       stroke="#3c3c3c"
+       id="use1967" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.74509799,0,0,0.74509799,91.921568,123.92157)"
+       fill="#414141"
+       stroke="#414141"
+       id="use1968" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.72941172,0,0,0.72941172,91.670587,155.67059)"
+       fill="#454545"
+       stroke="#454545"
+       id="use1969" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.71372545,0,0,0.71372545,91.419607,187.4196)"
+       fill="#494949"
+       stroke="#494949"
+       id="use1970" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.69411767,0,0,0.69411767,91.105882,219.10589)"
+       fill="#4e4e4e"
+       stroke="#4e4e4e"
+       id="use1971" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.67843139,0,0,0.67843139,90.854902,250.8549)"
+       fill="#525252"
+       stroke="#525252"
+       id="use1972" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.65882349,0,0,0.65882349,90.541176,282.54117)"
+       fill="#575757"
+       stroke="#575757"
+       id="use1973" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.64313722,0,0,0.64313722,90.290196,314.29019)"
+       fill="#5b5b5b"
+       stroke="#5b5b5b"
+       id="use1974" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.62352943,0,0,0.62352943,89.976471,345.97647)"
+       fill="#606060"
+       stroke="#606060"
+       id="use1975" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.60784316,0,0,0.60784316,89.72549,377.72549)"
+       fill="#646464"
+       stroke="#646464"
+       id="use1976" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.58823526,0,0,0.58823526,89.411764,409.41177)"
+       fill="#696969"
+       stroke="#696969"
+       id="use1977" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.57254899,0,0,0.57254899,89.160784,441.16079)"
+       fill="#6d6d6d"
+       stroke="#6d6d6d"
+       id="use1978" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.55686271,0,0,0.55686271,88.909804,472.90981)"
+       fill="#717171"
+       stroke="#717171"
+       id="use1979" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.53725493,0,0,0.53725493,88.596079,504.59608)"
+       fill="#767676"
+       stroke="#767676"
+       id="use1980" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.78039217,0,0,0.78039217,124.48627,28.486275)"
+       fill="#383838"
+       stroke="#383838"
+       id="use1981" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.7647059,0,0,0.7647059,124.23529,60.235295)"
+       fill="#3c3c3c"
+       stroke="#3c3c3c"
+       id="use1982" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.74509799,0,0,0.74509799,123.92157,91.921568)"
+       fill="#414141"
+       stroke="#414141"
+       id="use1983" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.72941172,0,0,0.72941172,123.67059,123.67059)"
+       fill="#454545"
+       stroke="#454545"
+       id="use1984" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.71372545,0,0,0.71372545,123.4196,155.4196)"
+       fill="#494949"
+       stroke="#494949"
+       id="use1985" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.69411767,0,0,0.69411767,123.10589,187.10589)"
+       fill="#4e4e4e"
+       stroke="#4e4e4e"
+       id="use1986" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.67843139,0,0,0.67843139,122.8549,218.8549)"
+       fill="#525252"
+       stroke="#525252"
+       id="use1987" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.65882349,0,0,0.65882349,122.54117,250.54117)"
+       fill="#575757"
+       stroke="#575757"
+       id="use1988" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.64313722,0,0,0.64313722,122.29019,282.29019)"
+       fill="#5b5b5b"
+       stroke="#5b5b5b"
+       id="use1989" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.62352943,0,0,0.62352943,121.97647,313.97647)"
+       fill="#606060"
+       stroke="#606060"
+       id="use1990" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.60784316,0,0,0.60784316,121.72549,345.72549)"
+       fill="#646464"
+       stroke="#646464"
+       id="use1991" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.58823526,0,0,0.58823526,121.41177,377.41177)"
+       fill="#696969"
+       stroke="#696969"
+       id="use1992" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.57254899,0,0,0.57254899,121.16079,409.16079)"
+       fill="#6d6d6d"
+       stroke="#6d6d6d"
+       id="use1993" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.55686271,0,0,0.55686271,120.90981,440.90981)"
+       fill="#717171"
+       stroke="#717171"
+       id="use1994" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.53725493,0,0,0.53725493,120.59608,472.59608)"
+       fill="#767676"
+       stroke="#767676"
+       id="use1995" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.52156866,0,0,0.52156866,120.3451,504.3451)"
+       fill="#7a7a7a"
+       stroke="#7a7a7a"
+       id="use1996" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.7647059,0,0,0.7647059,156.2353,28.235294)"
+       fill="#3c3c3c"
+       stroke="#3c3c3c"
+       id="use1997" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.74509799,0,0,0.74509799,155.92157,59.921568)"
+       fill="#414141"
+       stroke="#414141"
+       id="use1998" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.72941172,0,0,0.72941172,155.67059,91.670587)"
+       fill="#454545"
+       stroke="#454545"
+       id="use1999" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.71372545,0,0,0.71372545,155.4196,123.4196)"
+       fill="#494949"
+       stroke="#494949"
+       id="use2000" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.69411767,0,0,0.69411767,155.10589,155.10589)"
+       fill="#4e4e4e"
+       stroke="#4e4e4e"
+       id="use2001" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.67843139,0,0,0.67843139,154.8549,186.8549)"
+       fill="#525252"
+       stroke="#525252"
+       id="use2002" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.65882349,0,0,0.65882349,154.54117,218.54117)"
+       fill="#575757"
+       stroke="#575757"
+       id="use2003" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.64313722,0,0,0.64313722,154.29019,250.29019)"
+       fill="#5b5b5b"
+       stroke="#5b5b5b"
+       id="use2004" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.62352943,0,0,0.62352943,153.97647,281.97647)"
+       fill="#606060"
+       stroke="#606060"
+       id="use2005" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.60784316,0,0,0.60784316,153.72549,313.72549)"
+       fill="#646464"
+       stroke="#646464"
+       id="use2006" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.58823526,0,0,0.58823526,153.41177,345.41177)"
+       fill="#696969"
+       stroke="#696969"
+       id="use2007" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.57254899,0,0,0.57254899,153.16079,377.16079)"
+       fill="#6d6d6d"
+       stroke="#6d6d6d"
+       id="use2008" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.55686271,0,0,0.55686271,152.90981,408.90981)"
+       fill="#717171"
+       stroke="#717171"
+       id="use2009" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.53725493,0,0,0.53725493,152.59608,440.59608)"
+       fill="#767676"
+       stroke="#767676"
+       id="use2010" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.52156866,0,0,0.52156866,152.3451,472.3451)"
+       fill="#7a7a7a"
+       stroke="#7a7a7a"
+       id="use2011" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.50196075,0,0,0.50196075,152.03137,504.03137)"
+       fill="#7f7f7f"
+       stroke="#7f7f7f"
+       id="use2012" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.74509799,0,0,0.74509799,187.92157,27.921568)"
+       fill="#414141"
+       stroke="#414141"
+       id="use2013" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.72941172,0,0,0.72941172,187.67059,59.670587)"
+       fill="#454545"
+       stroke="#454545"
+       id="use2014" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.71372545,0,0,0.71372545,187.4196,91.419607)"
+       fill="#494949"
+       stroke="#494949"
+       id="use2015" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.69411767,0,0,0.69411767,187.10589,123.10589)"
+       fill="#4e4e4e"
+       stroke="#4e4e4e"
+       id="use2016" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.67843139,0,0,0.67843139,186.8549,154.8549)"
+       fill="#525252"
+       stroke="#525252"
+       id="use2017" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.65882349,0,0,0.65882349,186.54117,186.54117)"
+       fill="#575757"
+       stroke="#575757"
+       id="use2018" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.64313722,0,0,0.64313722,186.29019,218.29019)"
+       fill="#5b5b5b"
+       stroke="#5b5b5b"
+       id="use2019" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.62352943,0,0,0.62352943,185.97647,249.97647)"
+       fill="#606060"
+       stroke="#606060"
+       id="use2020" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.60784316,0,0,0.60784316,185.72549,281.72549)"
+       fill="#646464"
+       stroke="#646464"
+       id="use2021" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.58823526,0,0,0.58823526,185.41177,313.41177)"
+       fill="#696969"
+       stroke="#696969"
+       id="use2022" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.57254899,0,0,0.57254899,185.16079,345.16079)"
+       fill="#6d6d6d"
+       stroke="#6d6d6d"
+       id="use2023" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.55686271,0,0,0.55686271,184.90981,376.90981)"
+       fill="#717171"
+       stroke="#717171"
+       id="use2024" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.53725493,0,0,0.53725493,184.59608,408.59608)"
+       fill="#767676"
+       stroke="#767676"
+       id="use2025" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.52156866,0,0,0.52156866,184.3451,440.3451)"
+       fill="#7a7a7a"
+       stroke="#7a7a7a"
+       id="use2026" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.50196075,0,0,0.50196075,184.03137,472.03137)"
+       fill="#7f7f7f"
+       stroke="#7f7f7f"
+       id="use2027" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.48627448,0,0,0.48627448,183.78039,503.78039)"
+       fill="#838383"
+       stroke="#838383"
+       id="use2028" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.72941172,0,0,0.72941172,219.67059,27.670588)"
+       fill="#454545"
+       stroke="#454545"
+       id="use2029" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.71372545,0,0,0.71372545,219.4196,59.419607)"
+       fill="#494949"
+       stroke="#494949"
+       id="use2030" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.69411767,0,0,0.69411767,219.10589,91.105882)"
+       fill="#4e4e4e"
+       stroke="#4e4e4e"
+       id="use2031" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.67843139,0,0,0.67843139,218.8549,122.8549)"
+       fill="#525252"
+       stroke="#525252"
+       id="use2032" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.65882349,0,0,0.65882349,218.54117,154.54117)"
+       fill="#575757"
+       stroke="#575757"
+       id="use2033" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.64313722,0,0,0.64313722,218.29019,186.29019)"
+       fill="#5b5b5b"
+       stroke="#5b5b5b"
+       id="use2034" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.62352943,0,0,0.62352943,217.97647,217.97647)"
+       fill="#606060"
+       stroke="#606060"
+       id="use2035" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.60784316,0,0,0.60784316,217.72549,249.72549)"
+       fill="#646464"
+       stroke="#646464"
+       id="use2036" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.58823526,0,0,0.58823526,217.41177,281.41177)"
+       fill="#696969"
+       stroke="#696969"
+       id="use2037" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.57254899,0,0,0.57254899,217.16079,313.16079)"
+       fill="#6d6d6d"
+       stroke="#6d6d6d"
+       id="use2038" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.55686271,0,0,0.55686271,216.90981,344.90981)"
+       fill="#717171"
+       stroke="#717171"
+       id="use2039" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.53725493,0,0,0.53725493,216.59608,376.59608)"
+       fill="#767676"
+       stroke="#767676"
+       id="use2040" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.52156866,0,0,0.52156866,216.3451,408.3451)"
+       fill="#7a7a7a"
+       stroke="#7a7a7a"
+       id="use2041" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.50196075,0,0,0.50196075,216.03137,440.03137)"
+       fill="#7f7f7f"
+       stroke="#7f7f7f"
+       id="use2042" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.48627448,0,0,0.48627448,215.78039,471.78039)"
+       fill="#838383"
+       stroke="#838383"
+       id="use2043" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.46666664,0,0,0.46666664,215.46666,503.46666)"
+       fill="#888888"
+       stroke="#888888"
+       id="use2044" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.71372545,0,0,0.71372545,251.4196,27.419607)"
+       fill="#494949"
+       stroke="#494949"
+       id="use2045" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.69411767,0,0,0.69411767,251.10589,59.105882)"
+       fill="#4e4e4e"
+       stroke="#4e4e4e"
+       id="use2046" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.67843139,0,0,0.67843139,250.8549,90.854902)"
+       fill="#525252"
+       stroke="#525252"
+       id="use2047" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.65882349,0,0,0.65882349,250.54117,122.54117)"
+       fill="#575757"
+       stroke="#575757"
+       id="use2048" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.64313722,0,0,0.64313722,250.29019,154.29019)"
+       fill="#5b5b5b"
+       stroke="#5b5b5b"
+       id="use2049" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.62352943,0,0,0.62352943,249.97647,185.97647)"
+       fill="#606060"
+       stroke="#606060"
+       id="use2050" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.60784316,0,0,0.60784316,249.72549,217.72549)"
+       fill="#646464"
+       stroke="#646464"
+       id="use2051" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.58823526,0,0,0.58823526,249.41177,249.41177)"
+       fill="#696969"
+       stroke="#696969"
+       id="use2052" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.57254899,0,0,0.57254899,249.16079,281.16079)"
+       fill="#6d6d6d"
+       stroke="#6d6d6d"
+       id="use2053" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.55686271,0,0,0.55686271,248.90981,312.90981)"
+       fill="#717171"
+       stroke="#717171"
+       id="use2054" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.53725493,0,0,0.53725493,248.59608,344.59608)"
+       fill="#767676"
+       stroke="#767676"
+       id="use2055" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.52156866,0,0,0.52156866,248.3451,376.3451)"
+       fill="#7a7a7a"
+       stroke="#7a7a7a"
+       id="use2056" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.50196075,0,0,0.50196075,248.03137,408.03137)"
+       fill="#7f7f7f"
+       stroke="#7f7f7f"
+       id="use2057" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.48627448,0,0,0.48627448,247.78039,439.78039)"
+       fill="#838383"
+       stroke="#838383"
+       id="use2058" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.46666664,0,0,0.46666664,247.46666,471.46666)"
+       fill="#888888"
+       stroke="#888888"
+       id="use2059" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.45098037,0,0,0.45098037,247.21568,503.21568)"
+       fill="#8c8c8c"
+       stroke="#8c8c8c"
+       id="use2060" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.69411767,0,0,0.69411767,283.10589,27.105883)"
+       fill="#4e4e4e"
+       stroke="#4e4e4e"
+       id="use2061" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.67843139,0,0,0.67843139,282.8549,58.854902)"
+       fill="#525252"
+       stroke="#525252"
+       id="use2062" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.65882349,0,0,0.65882349,282.54117,90.541176)"
+       fill="#575757"
+       stroke="#575757"
+       id="use2063" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.64313722,0,0,0.64313722,282.29019,122.29019)"
+       fill="#5b5b5b"
+       stroke="#5b5b5b"
+       id="use2064" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.62352943,0,0,0.62352943,281.97647,153.97647)"
+       fill="#606060"
+       stroke="#606060"
+       id="use2065" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.60784316,0,0,0.60784316,281.72549,185.72549)"
+       fill="#646464"
+       stroke="#646464"
+       id="use2066" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.58823526,0,0,0.58823526,281.41177,217.41177)"
+       fill="#696969"
+       stroke="#696969"
+       id="use2067" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.57254899,0,0,0.57254899,281.16079,249.16079)"
+       fill="#6d6d6d"
+       stroke="#6d6d6d"
+       id="use2068" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.55686271,0,0,0.55686271,280.90981,280.90981)"
+       fill="#717171"
+       stroke="#717171"
+       id="use2069" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.53725493,0,0,0.53725493,280.59608,312.59608)"
+       fill="#767676"
+       stroke="#767676"
+       id="use2070" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.52156866,0,0,0.52156866,280.3451,344.3451)"
+       fill="#7a7a7a"
+       stroke="#7a7a7a"
+       id="use2071" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.50196075,0,0,0.50196075,280.03137,376.03137)"
+       fill="#7f7f7f"
+       stroke="#7f7f7f"
+       id="use2072" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.48627448,0,0,0.48627448,279.78039,407.78039)"
+       fill="#838383"
+       stroke="#838383"
+       id="use2073" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.46666664,0,0,0.46666664,279.46666,439.46666)"
+       fill="#888888"
+       stroke="#888888"
+       id="use2074" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.45098037,0,0,0.45098037,279.21568,471.21568)"
+       fill="#8c8c8c"
+       stroke="#8c8c8c"
+       id="use2075" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.43529409,0,0,0.43529409,278.9647,502.9647)"
+       fill="#909090"
+       stroke="#909090"
+       id="use2076" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.67843139,0,0,0.67843139,314.8549,26.854902)"
+       fill="#525252"
+       stroke="#525252"
+       id="use2077" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.65882349,0,0,0.65882349,314.54117,58.541176)"
+       fill="#575757"
+       stroke="#575757"
+       id="use2078" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.64313722,0,0,0.64313722,314.29019,90.290196)"
+       fill="#5b5b5b"
+       stroke="#5b5b5b"
+       id="use2079" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.62352943,0,0,0.62352943,313.97647,121.97647)"
+       fill="#606060"
+       stroke="#606060"
+       id="use2080" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.60784316,0,0,0.60784316,313.72549,153.72549)"
+       fill="#646464"
+       stroke="#646464"
+       id="use2081" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.58823526,0,0,0.58823526,313.41177,185.41177)"
+       fill="#696969"
+       stroke="#696969"
+       id="use2082" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.57254899,0,0,0.57254899,313.16079,217.16079)"
+       fill="#6d6d6d"
+       stroke="#6d6d6d"
+       id="use2083" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.55686271,0,0,0.55686271,312.90981,248.90981)"
+       fill="#717171"
+       stroke="#717171"
+       id="use2084" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.53725493,0,0,0.53725493,312.59608,280.59608)"
+       fill="#767676"
+       stroke="#767676"
+       id="use2085" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.52156866,0,0,0.52156866,312.3451,312.3451)"
+       fill="#7a7a7a"
+       stroke="#7a7a7a"
+       id="use2086" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.50196075,0,0,0.50196075,312.03137,344.03137)"
+       fill="#7f7f7f"
+       stroke="#7f7f7f"
+       id="use2087" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.48627448,0,0,0.48627448,311.78039,375.78039)"
+       fill="#838383"
+       stroke="#838383"
+       id="use2088" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.46666664,0,0,0.46666664,311.46666,407.46666)"
+       fill="#888888"
+       stroke="#888888"
+       id="use2089" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.45098037,0,0,0.45098037,311.21568,439.21568)"
+       fill="#8c8c8c"
+       stroke="#8c8c8c"
+       id="use2090" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.43529409,0,0,0.43529409,310.9647,470.9647)"
+       fill="#909090"
+       stroke="#909090"
+       id="use2091" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.41568625,0,0,0.41568625,310.65098,502.65098)"
+       fill="#959595"
+       stroke="#959595"
+       id="use2092" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.65882349,0,0,0.65882349,346.54117,26.541176)"
+       fill="#575757"
+       stroke="#575757"
+       id="use2093" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.64313722,0,0,0.64313722,346.29019,58.290196)"
+       fill="#5b5b5b"
+       stroke="#5b5b5b"
+       id="use2094" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.62352943,0,0,0.62352943,345.97647,89.976471)"
+       fill="#606060"
+       stroke="#606060"
+       id="use2095" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.60784316,0,0,0.60784316,345.72549,121.72549)"
+       fill="#646464"
+       stroke="#646464"
+       id="use2096" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.58823526,0,0,0.58823526,345.41177,153.41177)"
+       fill="#696969"
+       stroke="#696969"
+       id="use2097" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.57254899,0,0,0.57254899,345.16079,185.16079)"
+       fill="#6d6d6d"
+       stroke="#6d6d6d"
+       id="use2098" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.55686271,0,0,0.55686271,344.90981,216.90981)"
+       fill="#717171"
+       stroke="#717171"
+       id="use2099" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.53725493,0,0,0.53725493,344.59608,248.59608)"
+       fill="#767676"
+       stroke="#767676"
+       id="use2100" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.52156866,0,0,0.52156866,344.3451,280.3451)"
+       fill="#7a7a7a"
+       stroke="#7a7a7a"
+       id="use2101" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.50196075,0,0,0.50196075,344.03137,312.03137)"
+       fill="#7f7f7f"
+       stroke="#7f7f7f"
+       id="use2102" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.48627448,0,0,0.48627448,343.78039,343.78039)"
+       fill="#838383"
+       stroke="#838383"
+       id="use2103" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.46666664,0,0,0.46666664,343.46666,375.46666)"
+       fill="#888888"
+       stroke="#888888"
+       id="use2104" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.45098037,0,0,0.45098037,343.21568,407.21568)"
+       fill="#8c8c8c"
+       stroke="#8c8c8c"
+       id="use2105" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.43529409,0,0,0.43529409,342.9647,438.9647)"
+       fill="#909090"
+       stroke="#909090"
+       id="use2106" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.41568625,0,0,0.41568625,342.65098,470.65098)"
+       fill="#959595"
+       stroke="#959595"
+       id="use2107" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.39999998,0,0,0.39999998,342.4,502.4)"
+       fill="#999999"
+       stroke="#999999"
+       id="use2108" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.64313722,0,0,0.64313722,378.29019,26.290196)"
+       fill="#5b5b5b"
+       stroke="#5b5b5b"
+       id="use2109" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.62352943,0,0,0.62352943,377.97647,57.976471)"
+       fill="#606060"
+       stroke="#606060"
+       id="use2110" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.60784316,0,0,0.60784316,377.72549,89.72549)"
+       fill="#646464"
+       stroke="#646464"
+       id="use2111" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.58823526,0,0,0.58823526,377.41177,121.41177)"
+       fill="#696969"
+       stroke="#696969"
+       id="use2112" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.57254899,0,0,0.57254899,377.16079,153.16079)"
+       fill="#6d6d6d"
+       stroke="#6d6d6d"
+       id="use2113" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.55686271,0,0,0.55686271,376.90981,184.90981)"
+       fill="#717171"
+       stroke="#717171"
+       id="use2114" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.53725493,0,0,0.53725493,376.59608,216.59608)"
+       fill="#767676"
+       stroke="#767676"
+       id="use2115" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.52156866,0,0,0.52156866,376.3451,248.3451)"
+       fill="#7a7a7a"
+       stroke="#7a7a7a"
+       id="use2116" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.50196075,0,0,0.50196075,376.03137,280.03137)"
+       fill="#7f7f7f"
+       stroke="#7f7f7f"
+       id="use2117" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.48627448,0,0,0.48627448,375.78039,311.78039)"
+       fill="#838383"
+       stroke="#838383"
+       id="use2118" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.46666664,0,0,0.46666664,375.46666,343.46666)"
+       fill="#888888"
+       stroke="#888888"
+       id="use2119" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.45098037,0,0,0.45098037,375.21568,375.21568)"
+       fill="#8c8c8c"
+       stroke="#8c8c8c"
+       id="use2120" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.43529409,0,0,0.43529409,374.9647,406.9647)"
+       fill="#909090"
+       stroke="#909090"
+       id="use2121" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.41568625,0,0,0.41568625,374.65098,438.65098)"
+       fill="#959595"
+       stroke="#959595"
+       id="use2122" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.39999998,0,0,0.39999998,374.4,470.4)"
+       fill="#999999"
+       stroke="#999999"
+       id="use2123" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.38039213,0,0,0.38039213,374.08628,502.08628)"
+       fill="#9e9e9e"
+       stroke="#9e9e9e"
+       id="use2124" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.62352943,0,0,0.62352943,409.97647,25.976471)"
+       fill="#606060"
+       stroke="#606060"
+       id="use2125" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.60784316,0,0,0.60784316,409.72549,57.72549)"
+       fill="#646464"
+       stroke="#646464"
+       id="use2126" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.58823526,0,0,0.58823526,409.41177,89.411764)"
+       fill="#696969"
+       stroke="#696969"
+       id="use2127" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.57254899,0,0,0.57254899,409.16079,121.16079)"
+       fill="#6d6d6d"
+       stroke="#6d6d6d"
+       id="use2128" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.55686271,0,0,0.55686271,408.90981,152.90981)"
+       fill="#717171"
+       stroke="#717171"
+       id="use2129" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.53725493,0,0,0.53725493,408.59608,184.59608)"
+       fill="#767676"
+       stroke="#767676"
+       id="use2130" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.52156866,0,0,0.52156866,408.3451,216.3451)"
+       fill="#7a7a7a"
+       stroke="#7a7a7a"
+       id="use2131" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.50196075,0,0,0.50196075,408.03137,248.03137)"
+       fill="#7f7f7f"
+       stroke="#7f7f7f"
+       id="use2132" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.48627448,0,0,0.48627448,407.78039,279.78039)"
+       fill="#838383"
+       stroke="#838383"
+       id="use2133" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.46666664,0,0,0.46666664,407.46666,311.46666)"
+       fill="#888888"
+       stroke="#888888"
+       id="use2134" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.45098037,0,0,0.45098037,407.21568,343.21568)"
+       fill="#8c8c8c"
+       stroke="#8c8c8c"
+       id="use2135" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.43529409,0,0,0.43529409,406.9647,374.9647)"
+       fill="#909090"
+       stroke="#909090"
+       id="use2136" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.41568625,0,0,0.41568625,406.65098,406.65098)"
+       fill="#959595"
+       stroke="#959595"
+       id="use2137" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.39999998,0,0,0.39999998,406.4,438.4)"
+       fill="#999999"
+       stroke="#999999"
+       id="use2138" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.38039213,0,0,0.38039213,406.08628,470.08628)"
+       fill="#9e9e9e"
+       stroke="#9e9e9e"
+       id="use2139" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.36470586,0,0,0.36470586,405.8353,501.8353)"
+       fill="#a2a2a2"
+       stroke="#a2a2a2"
+       id="use2140" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.60784316,0,0,0.60784316,441.72549,25.725491)"
+       fill="#646464"
+       stroke="#646464"
+       id="use2141" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.58823526,0,0,0.58823526,441.41177,57.411764)"
+       fill="#696969"
+       stroke="#696969"
+       id="use2142" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.57254899,0,0,0.57254899,441.16079,89.160784)"
+       fill="#6d6d6d"
+       stroke="#6d6d6d"
+       id="use2143" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.55686271,0,0,0.55686271,440.90981,120.90981)"
+       fill="#717171"
+       stroke="#717171"
+       id="use2144" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.53725493,0,0,0.53725493,440.59608,152.59608)"
+       fill="#767676"
+       stroke="#767676"
+       id="use2145" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.52156866,0,0,0.52156866,440.3451,184.3451)"
+       fill="#7a7a7a"
+       stroke="#7a7a7a"
+       id="use2146" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.50196075,0,0,0.50196075,440.03137,216.03137)"
+       fill="#7f7f7f"
+       stroke="#7f7f7f"
+       id="use2147" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.48627448,0,0,0.48627448,439.78039,247.78039)"
+       fill="#838383"
+       stroke="#838383"
+       id="use2148" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.46666664,0,0,0.46666664,439.46666,279.46666)"
+       fill="#888888"
+       stroke="#888888"
+       id="use2149" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.45098037,0,0,0.45098037,439.21568,311.21568)"
+       fill="#8c8c8c"
+       stroke="#8c8c8c"
+       id="use2150" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.43529409,0,0,0.43529409,438.9647,342.9647)"
+       fill="#909090"
+       stroke="#909090"
+       id="use2151" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.41568625,0,0,0.41568625,438.65098,374.65098)"
+       fill="#959595"
+       stroke="#959595"
+       id="use2152" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.39999998,0,0,0.39999998,438.4,406.4)"
+       fill="#999999"
+       stroke="#999999"
+       id="use2153" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.38039213,0,0,0.38039213,438.08628,438.08628)"
+       fill="#9e9e9e"
+       stroke="#9e9e9e"
+       id="use2154" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.36470586,0,0,0.36470586,437.8353,469.8353)"
+       fill="#a2a2a2"
+       stroke="#a2a2a2"
+       id="use2155" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.34509802,0,0,0.34509802,437.52157,501.52157)"
+       fill="#a7a7a7"
+       stroke="#a7a7a7"
+       id="use2156" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.58823526,0,0,0.58823526,473.41177,25.411764)"
+       fill="#696969"
+       stroke="#696969"
+       id="use2157" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.57254899,0,0,0.57254899,473.16079,57.160784)"
+       fill="#6d6d6d"
+       stroke="#6d6d6d"
+       id="use2158" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.55686271,0,0,0.55686271,472.90981,88.909804)"
+       fill="#717171"
+       stroke="#717171"
+       id="use2159" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.53725493,0,0,0.53725493,472.59608,120.59608)"
+       fill="#767676"
+       stroke="#767676"
+       id="use2160" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.52156866,0,0,0.52156866,472.3451,152.3451)"
+       fill="#7a7a7a"
+       stroke="#7a7a7a"
+       id="use2161" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.50196075,0,0,0.50196075,472.03137,184.03137)"
+       fill="#7f7f7f"
+       stroke="#7f7f7f"
+       id="use2162" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.48627448,0,0,0.48627448,471.78039,215.78039)"
+       fill="#838383"
+       stroke="#838383"
+       id="use2163" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.46666664,0,0,0.46666664,471.46666,247.46666)"
+       fill="#888888"
+       stroke="#888888"
+       id="use2164" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.45098037,0,0,0.45098037,471.21568,279.21568)"
+       fill="#8c8c8c"
+       stroke="#8c8c8c"
+       id="use2165" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.43529409,0,0,0.43529409,470.9647,310.9647)"
+       fill="#909090"
+       stroke="#909090"
+       id="use2166" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.41568625,0,0,0.41568625,470.65098,342.65098)"
+       fill="#959595"
+       stroke="#959595"
+       id="use2167" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.39999998,0,0,0.39999998,470.4,374.4)"
+       fill="#999999"
+       stroke="#999999"
+       id="use2168" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.38039213,0,0,0.38039213,470.08628,406.08628)"
+       fill="#9e9e9e"
+       stroke="#9e9e9e"
+       id="use2169" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.36470586,0,0,0.36470586,469.8353,437.8353)"
+       fill="#a2a2a2"
+       stroke="#a2a2a2"
+       id="use2170" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.34509802,0,0,0.34509802,469.52157,469.52157)"
+       fill="#a7a7a7"
+       stroke="#a7a7a7"
+       id="use2171" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.32941175,0,0,0.32941175,469.27059,501.27059)"
+       fill="#ababab"
+       stroke="#ababab"
+       id="use2172" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.57254899,0,0,0.57254899,505.16079,25.160784)"
+       fill="#6d6d6d"
+       stroke="#6d6d6d"
+       id="use2173" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.55686271,0,0,0.55686271,504.90981,56.909804)"
+       fill="#717171"
+       stroke="#717171"
+       id="use2174" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.53725493,0,0,0.53725493,504.59608,88.596079)"
+       fill="#767676"
+       stroke="#767676"
+       id="use2175" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.52156866,0,0,0.52156866,504.3451,120.3451)"
+       fill="#7a7a7a"
+       stroke="#7a7a7a"
+       id="use2176" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.50196075,0,0,0.50196075,504.03137,152.03137)"
+       fill="#7f7f7f"
+       stroke="#7f7f7f"
+       id="use2177" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.48627448,0,0,0.48627448,503.78039,183.78039)"
+       fill="#838383"
+       stroke="#838383"
+       id="use2178" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.46666664,0,0,0.46666664,503.46666,215.46666)"
+       fill="#888888"
+       stroke="#888888"
+       id="use2179" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.45098037,0,0,0.45098037,503.21568,247.21568)"
+       fill="#8c8c8c"
+       stroke="#8c8c8c"
+       id="use2180" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.43529409,0,0,0.43529409,502.9647,278.9647)"
+       fill="#909090"
+       stroke="#909090"
+       id="use2181" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.41568625,0,0,0.41568625,502.65098,310.65098)"
+       fill="#959595"
+       stroke="#959595"
+       id="use2182" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.39999998,0,0,0.39999998,502.4,342.4)"
+       fill="#999999"
+       stroke="#999999"
+       id="use2183" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.38039213,0,0,0.38039213,502.08628,374.08628)"
+       fill="#9e9e9e"
+       stroke="#9e9e9e"
+       id="use2184" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.36470586,0,0,0.36470586,501.8353,405.8353)"
+       fill="#a2a2a2"
+       stroke="#a2a2a2"
+       id="use2185" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.34509802,0,0,0.34509802,501.52157,437.52157)"
+       fill="#a7a7a7"
+       stroke="#a7a7a7"
+       id="use2186" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.32941175,0,0,0.32941175,501.27059,469.27059)"
+       fill="#ababab"
+       stroke="#ababab"
+       id="use2187" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#path4"
+       xlink:href="#path4"
+       transform="matrix(0.3098039,0,0,0.3098039,500.95686,500.95686)"
+       fill="#b0b0b0"
+       stroke="#b0b0b0"
+       id="use2188" />
+  </g>
+</svg>

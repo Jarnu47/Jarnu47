@@ -94,6 +94,7 @@ header {
     flex-direction: row;
     position: fixed;
     z-index: 192;
+    border-bottom: 2px solid var(--accent-0);
 }
 
 img#profile {
@@ -117,8 +118,9 @@ div#header-line {
     height: 2px;
     background: var(--accent-0);
     border-radius: 1px;
-    margin: 0 -1px;
+    margin: -1px 8px;
     padding: 0;
+    z-index: 200;
 }
 
 ul#navbar {
@@ -133,7 +135,17 @@ ul#navbar {
 
 ul#navbar > li {
     width: 160px;
-    height: 64px;
+    height: 62px;
+    border-bottom: 2px solid var(--accent-0);
+    transform: translateY(1px);
+    z-index: 195;
+}
+
+ul#navbar > li.active {
+    border-bottom: 2px solid var(--background-1);
+    border-left: 2px solid var(--accent-0);
+    border-right: 2px solid var(--accent-0);
+    background: #14242b80;
 }
 
 ul#navbar > li > a {
@@ -263,4 +275,10 @@ div#footer-right > ul > li, div#footer-right > ul > li > a {
     height: 32px;
     margin: 0;
     padding: 0;
+}
+
+
+/* Devices that support hover and fine pointer (like a mouse) */
+@media (pointer: fine) and (hover: hover) {
+    
 }
