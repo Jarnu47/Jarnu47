@@ -1,97 +1,24 @@
+---
+title: Home
+description: Optional page-specific description (overrides site-wide one if set)
+image: /assets/preview-image.png   (optional, overrides site-wide logo for this page)
+---
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>Jarnu47</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
-  </head>
-  <body>
-    <header>
-      <img id="profile" src="assets/images/profile.svg" alt="Profile Picture" />
-      <div id="header-main">
-        <span id="name">Jarnu47</span>
-        <div id="header-line"></div>
-        <ul id="navbar">
-          <li class="active"><a href="/index.html">
-            <img class="nav-icon" src="assets/icons/home.svg" alt="Home Icon" />
-            <span class="nav-text">Home</span>
-          </a></li>
-          <li><a href="/projects.html">
-            <img class="nav-icon" src="assets/icons/wrench.svg" alt="Projects Icon" />
-            <span class="nav-text">Projects</span>
-          </a></li>
-          <li><a href="/gallery.html">
-            <img class="nav-icon" src="assets/icons/camera.svg" alt="Gallery Icon" />
-            <span class="nav-text">Gallery</span>
-          </a></li>
-          <li><a href="/music.html">
-            <img class="nav-icon" src="assets/icons/home.svg" alt="Music Icon" />
-            <span class="nav-text">Music</span>
-          </a></li>
-          <li><a href="/rants.html">
-            <img class="nav-icon" src="assets/icons/doc.svg" alt="Rants Icon" />
-            <span class="nav-text">Rants</span>
-          </a></li>
-        </ul>
-      </div>
-      <a href="https://github.com/Jarnu47/jarnu47.github.io" target="_blank">
-        <img id="repo-link" src="assets/images/repo-link.svg" alt="GitHub Repository Link" />
-      </a>
-    </header>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    {% seo %}
+    {% include head.html %}
+</head>
+<body>
+    {% include header.html %}
+
     <main>
-      <div class="content-container">
-        <div class="content-block left">
-          <h1>Hello, World!</h1>
-          <h2>about mii</h2>
-          <p>Hi! I am Jarnu47, a real human from Canada. I am a photographer, graphic designer, musician, bad electrical engineer, and even worse programmer.</p>
-          <p>I am currently learning about music composition alongside many electronic projects that I will likely never finish.</p>
-        </div>
-        <div class="content-block right card">
-          <h2>Featured Project:</h2>
-          <img class="card-image" src="assets/images/projects/this/project-thumbnail.png" alt="Website Thumbnail" />
-          <h4>This Website</h4>
-          <p>I am still procrastinating on my other projects, so the only currently active one is this website itself. I am constantly updating this website to improve its design, at least at the time of writing this.</p>
-          <p>If this website hasn't been updated in forever, click the button below to wake me up.</p>
-          <a class="card-button" href="/projects.html">View Projects</a>
-          <a class="card-button" href="/projects.html">Wake Me Up</a>
-        </div>
-        <div class="content-block left">
-          <h1>Hello, World!</h1>
-          <h2>about mii</h2>
-          <p>Hi! I am Jarnu47, a real human from Canada. I am a photographer, graphic designer, musician, bad electrical engineer, and even worse programmer.</p>
-          <p>I am currently learning about music composition alongside many electronic projects that I will likely never finish.</p>
-        </div>
-        <div class="content-block left">
-          <h1>Hello, World!</h1>
-          <h2>about mii</h2>
-          <p>Hi! I am Jarnu47, a real human from Canada. I am a photographer, graphic designer, musician, bad electrical engineer, and even worse programmer.</p>
-          <p>I am currently learning about music composition alongside many electronic projects that I will likely never finish.</p>
-        </div>
-      </div>
+        <!-- page content -->
     </main>
-    <footer>
-      <div id="footer-left">
-        <span>© 2026 Jarnu47. All rights reserved.</span>
-        <span>Made with ♡ by Jarnu47</span>
-      </div>
-      <div id="footer-right">
-        <span>Find Me On:</span>
-        <ul id="footer-links">
-          <li><a href="https://github.com/Jarnu47" target="_blank">
-            <img class="footer-icon" src="assets/icons/github.svg" alt="GitHub Icon" />
-          </a></li>
-          <li><a href="https://www.instagram.com/jarnu47/" target="_blank">
-            <img class="footer-icon" src="assets/icons/instagram.svg" alt="Instagram Icon" />
-          </a></li>
-          <li><a href="https://www.youtube.com/@Jarnu47" target="_blank">
-            <img class="footer-icon" src="assets/icons/youtube.svg" alt="YouTube Icon" />
-          </a></li>
-          <li><a href="https://bsky.app/profile/jarnu47.bsky.social" target="_blank">
-            <img class="footer-icon" src="assets/icons/bsky.svg" alt="Bluesky Icon" />
-          </a></li>
-      </div>
-    </footer>
-  </body>
+
+    {% include footer.html %}
+</body>
 </html>

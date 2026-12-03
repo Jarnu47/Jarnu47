@@ -1,0 +1,27 @@
+title: Your Site Name
+description: A short description of your site (used as fallback SEO description)
+url: "https://yourusername.github.io"
+baseurl: ""   # only set this to "/repo-name" if this is a PROJECT page, not a user page
+
+logo: /assets/logo.png   # fallback og:image / seo image
+
+social:
+  name: Your Site/Team Name
+  links:
+    - https://github.com/yourusername
+    - https://www.youtube.com/@yourhandle
+    # add any other official profiles here
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - node_modules/
+  - package.json
+  - package-lock.json
+  - "*.log"
