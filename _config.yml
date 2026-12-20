@@ -1,16 +1,16 @@
-title: Your Site Name
-description: A short description of your site (used as fallback SEO description)
+title: Jarnu47
+description: Welcome to my website!
 url: "https://yourusername.github.io"
 baseurl: ""   # only set this to "/repo-name" if this is a PROJECT page, not a user page
 
+author: "Jarnu47"
 logo: /assets/logo.png   # fallback og:image / seo image
 
 social:
-  name: Your Site/Team Name
+  name: Jarnu47
   links:
-    - https://github.com/yourusername
-    - https://www.youtube.com/@yourhandle
-    # add any other official profiles here
+    - https://github.com/Jarnu47
+    - https://www.youtube.com/@Jarnu47
 
 plugins:
   - jekyll-feed

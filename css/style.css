@@ -1,0 +1,234 @@
+:root {
+    --bg-d1: #1a1d20;
+    --bg-00: #272a2b;
+    --bg-t0: #383b3ba0;
+    --bg-l1: #373a39;
+    --ac-d1: #d3584a;
+    --ac-00: #f67d58;
+    --ac-l1: #ffaa79;
+    --tx-d1: #ba9a7e;
+    --tx-00: #decaae;
+    --tx-l1: #ece6cf;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-d1);
+    color: var(--tx-00);
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--ac-00);
+    margin: 0;
+}
+
+h2 {
+    font-size: 2.5rem;
+    font-weight: 500;
+}
+
+p {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1rem;
+    line-height: 1.3;
+    margin: 0;
+}
+
+.header {
+    width: 100%;
+    height: 96px;
+    background-color: var(--bg-t0);
+    backdrop-filter: blur(8px);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+}
+
+.header-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: start;
+    padding: 0 48px;
+    height: 100%;
+    gap: 16px;
+}
+
+.repo-link {
+    width: 96px;
+    height: 96px;
+    fill: var(--ac-00);
+}
+
+.repo-link:hover {
+    fill: var(--ac-l1);
+    cursor: pointer;
+}
+
+.logo {
+    width: 64px;
+    height: 64px;
+}
+
+.site-title {
+    font-size: 2.25rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+.nav-item {
+    height: 100%;
+    border: 4px solid transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    gap: 8px;
+    color: var(--ac-00);
+    text-decoration: none !important;
+    padding: 0 8px;
+}
+
+.nav-item:hover {
+    border-bottom: 4px solid var(--ac-00);
+    cursor: pointer;
+}
+
+.nav-icon {
+    width: 24px;
+    height: 24px;
+}
+
+.nav-text {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+main {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    padding: calc(64px + 96px) 64px 64px;
+    gap: 48px;
+    align-items: center;
+}
+
+.card {
+    max-width: 960px;
+    width: 100%;
+    background-color: var(--bg-00);
+    border-radius: 32px;
+    padding: 24px;
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+    align-items: start;
+    justify-content: space-between;
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: start;
+    justify-content: start;
+}
+
+.card-image {
+    max-width: 50%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.mini-code {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 1rem;
+    color: var(--tx-d1);
+}
+
+.tag-container {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    align-items: start;
+    justify-content: start;
+    flex-wrap: wrap;
+}
+
+.tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 1rem;
+    color: var(--tx-l1);
+    background-color: var(--bg-d1);
+    padding: 10px;
+    border-radius: 255px;
+    height: 36px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none !important;
+}
+
+.tag-icon {
+    width: 16px;
+    height: 16px;
+}
+
+.tag span {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 1rem;
+    color: var(--tx-l1);
+    margin-right: 2px;
+}
+
+.button-container {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+}
+
+.button {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 0 16px;
+    border-radius: 8px;
+    height: 42px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none !important;
+}
+
+.button.primary {
+    background-color: var(--ac-00);
+    color: var(--bg-d1);
+}
+
+.button.secondary {
+    background-color: transparent;
+    color: var(--ac-00);
+    border: 2px solid var(--ac-00);
+}
+
+@media (hover: none) {
+    *.hover {
+        border: none !important;
+        cursor: default !important;
+        color: default !important;
+        background-color: default !important;
+    }
+}
