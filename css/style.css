@@ -93,7 +93,7 @@ p {
     justify-content: center;
     width: fit-content;
     gap: 8px;
-    color: var(--ac-00);
+    color: var(--tx-00);
     text-decoration: none !important;
     padding: 0 8px;
 }
@@ -104,8 +104,8 @@ p {
 }
 
 .nav-icon {
-    width: 24px;
-    height: 24px;
+    width: 32px;
+    height: 32px;
 }
 
 .nav-text {
@@ -168,12 +168,12 @@ main {
 
 .tag {
     font-family: 'JetBrains Mono', monospace;
-    font-size: 1rem;
+    font-size: 0.8rem;
     color: var(--tx-l1);
     background-color: var(--bg-d1);
-    padding: 10px;
+    padding: 6px;
     border-radius: 255px;
-    height: 36px;
+    height: 32px;
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -182,8 +182,8 @@ main {
 }
 
 .tag-icon {
-    width: 16px;
-    height: 16px;
+    width: 20px;
+    height: 20px;
 }
 
 .tag span {
@@ -222,6 +222,11 @@ main {
     background-color: transparent;
     color: var(--ac-00);
     border: 2px solid var(--ac-00);
+}
+
+.button-icon {
+    width: 16px;
+    height: 16px;
 }
 
 @media (hover: none) {

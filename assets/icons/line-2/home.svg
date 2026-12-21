@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8" ?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
-    <g fill="none" stroke="var(--primary, #DECAAE)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
-        <path transform="translate(-296 -242)" d="M310 248L304 244L298 248" />
-        <path transform="translate(-296 -242)" d="M299 247.5L299 255L309 255L309 247.5" />
-    </g>
-    <path fill="none" stroke="var(--accent, #F67D58)" stroke-width="1" stroke-linejoin="round" transform="translate(-296.5 -242.5)" d="M302.5 255.5L302.5 251.5Q302.5 251.4015 302.5192 251.3049Q302.53842 251.2083 302.57611 251.11729Q302.6138 251.02631 302.66852 250.94441Q302.72324 250.86252 302.79288 250.79288Q302.86252 250.72324 302.94443 250.66852Q303.02631 250.6138 303.11731 250.57611Q303.20831 250.53842 303.3049 250.51921Q303.40152 250.5 303.5 250.5L305.5 250.5Q305.59845 250.5 305.69507 250.51921Q305.79166 250.53842 305.88266 250.5761Q305.97363 250.6138 306.05554 250.66852Q306.13745 250.72324 306.20709 250.79288Q306.27673 250.86252 306.33145 250.94441Q306.38617 251.02631 306.42386 251.11729Q306.46155 251.2083 306.48077 251.3049Q306.5 251.4015 306.5 251.5L306.5 255.5Q306.5 255.5 306.5 255.5L302.5 255.5Q302.5 255.5 302.5 255.5Z" />
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <g fill="none" stroke="var(--primary, #DECAAE)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 10L12 3L2 10" />
+    <path d="M4 9L4 21L20 21L20 9" />
+  </g>
+  <path fill="none" stroke="var(--accent, #F67D58)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M10 21L10 14Q10 13 11 13L13 13Q14 13 14 14L14 21L10 21Z" />
 </svg>

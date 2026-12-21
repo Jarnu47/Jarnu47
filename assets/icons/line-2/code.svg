@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8" ?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
-    <path fill="none" stroke="var(--accent, #F67D58)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M10 4L6 12" />
-    <g fill="none" stroke="var(--primary, #DECAAE)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M11 6L14 8L11 10" />
-        <path d="M5 6L2 8L5 10" />
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+    <path fill="none" stroke="var(--accent, #F67D58)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M15 5L9 19" />
+    <g fill="none" stroke="var(--primary, #DECAAE)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M17 8L22 12L17 16" />
+        <path d="M7 8L2 12L7 16" />
     </g>
 </svg>
